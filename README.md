@@ -4,7 +4,7 @@ Live: https://jaykk99.github.io/bnb-media-site/
 
 The business website for **Bnb Media**, cinematic walkthrough videos for Airbnb hosts in Winnipeg, built from your listing photos. Under 90 seconds, listing-ready in 48 hours.
 
-Live: https://bnb-media.onrender.com/
+Live: https://bnb-media-site.pages.dev/
 
 ## Stack
 

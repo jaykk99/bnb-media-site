@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bnb-media.onrender.com/sitemap.xml
+Sitemap: https://bnb-media-site.pages.dev/sitemap.xml
